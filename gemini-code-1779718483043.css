@@ -1,0 +1,73 @@
+/* ============================================================
+   SOLTECH ELECTRICAL — Universal Core Layout Variables & Grid
+   ============================================================ */
+:root {
+  --black:   #0a0a0a;
+  --navy:    #0d2137;
+  --white:   #ffffff;
+  --yellow:  #f5c518;
+  --yellow2: #d4aa10;
+  --gray:    #f4f6f9;
+  --gray2:   #e2e6ed;
+  --text:    #2c3e50;
+  --muted:   #6b7a8d;
+  --radius:  8px;
+  --shadow2: 0 8px 40px rgba(13,33,55,0.15);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body { font-family: 'DM Sans', sans-serif; color: var(--text); background: var(--white); overflow-x: hidden; line-height: 1.6; }
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+h1, h2, h3, h4 { font-family: 'Bebas Neue', cursive; letter-spacing: 1.5px; line-height: 1.1; }
+h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); }
+h2 { font-size: clamp(2rem, 4vw, 2.8rem); text-transform: uppercase; color: var(--navy); }
+p { font-size: 1rem; line-height: 1.75; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.section-padding { padding: 80px 0; }
+
+/* ----- FIXED TOP HEAD NAVIGATION ----- */
+.navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: var(--navy); padding: 15px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.15); }
+.nav-container { display: flex; align-items: center; justify-content: space-between; }
+.logo { font-family: 'Bebas Neue', cursive; font-size: 2rem; color: var(--white); letter-spacing: 1.5px; }
+.logo span { color: var(--yellow); }
+.nav-links { display: flex; gap: 25px; }
+.nav-links a { color: rgba(255,255,255,0.85); font-weight: 500; font-size: 0.95rem; transition: 0.3s; }
+.nav-links a:hover { color: var(--yellow); }
+.nav-cta { display: flex; align-items: center; gap: 15px; }
+.hamburger { display: none; flex-direction: column; gap: 5px; background: transparent; border: none; cursor: pointer; }
+.hamburger span { display: block; width: 25px; height: 3px; background: var(--white); border-radius: 2px; }
+
+/* ----- OVERLAY DRAWER PANEL ----- */
+.mobile-nav { position: fixed; top: 70px; left: 0; right: 0; background: var(--navy); display: none; flex-direction: column; padding: 25px; gap: 15px; z-index: 999; border-top: 1px solid rgba(255,255,255,0.1); }
+.mobile-nav a { color: var(--white); font-size: 1.1rem; font-weight: 600; }
+.mobile-nav.open { display: flex; }
+
+/* ----- COMPONENT ACTIONS ----- */
+.btn { display: inline-flex; align-items: center; padding: 12px 28px; border-radius: var(--radius); font-weight: 700; transition: 0.3s; }
+.btn-yellow { background: var(--yellow); color: var(--black); }
+.btn-yellow:hover { background: var(--yellow2); transform: translateY(-2px); }
+.btn-outline { background: transparent; color: var(--white); border: 2px solid var(--white); }
+.btn-outline:hover { background: var(--white); color: var(--navy); }
+.card { background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.05); transition: 0.3s; }
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow2); }
+
+/* ----- STRUCTURAL FOOTER BLOCK ----- */
+footer { background: var(--black); color: var(--white); padding: 60px 0 30px; margin-top: auto; }
+.footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; margin-bottom: 40px; }
+.footer-brand h3 { font-size: 1.8rem; margin-bottom: 15px; }
+.footer-brand h3 span { color: var(--yellow); }
+.footer-tagline { color: #a0a0a0; font-size: 0.9rem; }
+.footer-col h4 { font-size: 1.2rem; color: var(--yellow); margin-bottom: 15px; text-transform: uppercase; }
+.footer-links li { margin-bottom: 10px; }
+.footer-links a { color: #d0d0d0; font-size: 0.9rem; transition: 0.3s; }
+.footer-links a:hover { color: var(--yellow); }
+.footer-contact-list li { color: #d0d0d0; font-size: 0.9rem; margin-bottom: 12px; }
+.footer-bottom { text-align: center; border-top: 1px solid #222; padding-top: 20px; color: #666; font-size: 0.85rem; }
+
+/* ----- WHATSAPP UTILITY WIDGET ----- */
+.whatsapp-float { position: fixed; bottom: 30px; right: 30px; z-index: 1000; }
+.whatsapp-icon { width: 55px; height: 55px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
+.whatsapp-icon svg { width: 30px; height: 30px; fill: white; }
+@media (max-width: 992px) { .nav-links { display: none; } .hamburger { display: flex; } }

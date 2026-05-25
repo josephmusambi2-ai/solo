@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore our specialized engineering services: Commercial electrical cabling, hybrid industrial solar grids, and smart CCTV network setups." />
+  <title>Engineering Services | Soltech Electrical Kenya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./shared.css" />
+  <style>
+    .inner-hero {
+      background: linear-gradient(rgba(10,10,10,0.85), rgba(13,33,55,0.95)), url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1600&q=80');
+      background-size: cover; background-position: center; padding: 140px 0 60px; text-align: center; color: var(--white);
+    }
+    .inner-hero h1 { font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 10px; text-transform: uppercase; }
+    .detailed-grid { display: grid; grid-template-columns: 1fr; gap: 40px; margin-top: 40px; }
+    .detail-card { display: grid; grid-template-columns: 350px 1fr; gap: 30px; background: var(--white); padding: 30px; border-radius: var(--radius); border: 1px solid var(--gray2); }
+    .detail-card img { width: 100%; height: 240px; object-fit: cover; border-radius: var(--radius); }
+    .detail-text h3 { font-size: 1.8rem; color: var(--navy); margin-bottom: 10px; text-transform: uppercase; }
+    .spec-list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 15px; background: var(--gray); padding: 15px; border-radius: var(--radius); }
+    .spec-list li { font-size: 0.9rem; color: var(--text); font-weight: 500; }
+    @media (max-width: 900px) { .detail-card { grid-template-columns: 1fr; } .spec-list { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="./index.html" class="logo">Soltech <span>Electrical</span></a>
+      <ul class="nav-links">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./about.html">About Us</a></li>
+        <li><a href="./services.html">Services</a></li>
+        <li><a href="./gallery.html">Project Gallery</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="./contact.html" class="btn btn-yellow">⚡ Get Quote</a>
+        <button class="hamburger" aria-label="Toggle Menu Panel"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-nav">
+    <a href="./index.html">Home</a>
+    <a href="./about.html">About Us</a>
+    <a href="./services.html">Services</a>
+    <a href="./gallery.html">Project Gallery</a>
+    <a href="./contact.html">Contact</a>
+    <a href="./contact.html" class="btn btn-yellow">⚡ Get Quote</a>
+  </div>
+
+  <header class="inner-hero">
+    <div class="container">
+      <h1>Our Technical Specializations</h1>
+      <p style="color: var(--yellow); font-weight: 700; text-transform: uppercase;">Licensed Commercial & Industrial Deployments</p>
+    </div>
+  </header>
+
+  <section class="section-padding">
+    <div class="container">
+      <div class="detailed-grid">
+        
+        <div class="detail-card">
+          <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600&q=80" alt="Electrical phase installation tracking" />
+          <div class="detail-text">
+            <h3>Industrial Electrical Cabling</h3>
+            <p>Complete multi-phase distribution network configurations, safety grounding matrix design, asset relocation wiring, and heavy manufacturing system integrations built to strict national compliance rules.</p>
+            <ul class="spec-list">
+              <li>⚡ 3-Phase Factory Power Panels</li>
+              <li>⚡ Substation Diagnostics</li>
+              <li>⚡ Grounding Resistance Audits</li>
+              <li>⚡ Automated Switchgear Integration</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <img src="https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=600&q=80" alt="Photovoltaic grid tracking system array" />
+          <div class="detail-text">
+            <h3>Commercial Solar Integration</h3>
+            <p>Engineering robust commercial and off-grid photovoltaic field arrays. Our technical blueprints cover professional inverter balancing, industrial lithium energy containment, and net-metering grid connection setup.</p>
+            <ul class="spec-list">
+              <li>☀️ Off-Grid Industrial Arrays</li>
+              <li>☀️ Hybrid Energy Inverter Racks</li>
+              <li>☀️ Dedicated Lithium Battery Banks</li>
+              <li>☀️ Peak-Load Optimization Mapping</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Remote camera security tracking installation" />
+          <div class="detail-text">
+            <h3>Multi-Channel CCTV Security Surveillance</h3>
+            <p>Deploying smart multi-camera protection loops for critical tracking parameters. System setups feature fiber backbones, high-capacity local Network Video Recording (NVR) frames, and secure remote mobile monitoring dashboards.</p>
+            <ul class="spec-list">
+              <li>🔒 Ultra-HD Multi-Lens NVR Routing</li>
+              <li>🔒 Cross-Platform Remote Live Feeds</li>
+              <li>🔒 AI-Assisted Perimeter Tripwires</li>
+              <li>🔒 Hardened Component Enclosures</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>Soltech <span>Electrical</span></h3>
+        <p class="footer-tagline">Licensed site electrical deployments, industrial off-grid solar arrays, corporate multi-camera CCTV tracking, and perimeter safety fencing systems inside Kenya.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about.html">About Us</a></li>
+          <li><a href="./services.html">Services</a></li>
+          <li><a href="./gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Specializations</h4>
+        <ul class="footer-links">
+          <li><a href="./services.html">Electrical Cabling</a></li>
+          <li><a href="./services.html">Solar Solutions</a></li>
+          <li><a href="./services.html">CCTV Surveillance</a></li>
+          <li><a href="./services.html">Security Fencing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Regional Office</h4>
+        <ul class="footer-contact-list">
+          <li>📍 Nairobi, Kenya</li>
+          <li>📞 +254 110 423872</li>
+          <li>✉️ info@soltechelectrical.co.ke</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom"><p>&copy; 2026 Soltech Electrical Kenya. All Rights Reserved.</p></div>
+  </footer>
+  <script src="./main.js"></script>
+</body>
+</html>
